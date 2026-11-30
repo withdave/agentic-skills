@@ -32,6 +32,7 @@ For other clients, see the [installation guide](../INSTALLATION.md).
 | [qlik-sense-app-analysis](skills/qlik-sense-app-analysis/SKILL.md) | Community | MCP-based app exploration, chart/sheet authoring and governance workflows |
 | [qlik-load-script](skills/qlik-load-script/SKILL.md) | Community | Qlik Sense load scripting, data preparation and ML feature preparation |
 | [qlik-ai-readiness-optimizer](skills/qlik-ai-readiness-optimizer/SKILL.md) | Qlik | Assessing and improving apps for Qlik Answers and MCP use |
+| [qlik-dollar-sign-expansion](skills/qlik-dollar-sign-expansion/SKILL.md) | Community | Explaining variable and calculated expansion in chart expressions |
 
 ## Support
 
